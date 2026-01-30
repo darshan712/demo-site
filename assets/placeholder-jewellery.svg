@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="Jewellery placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f0f0f"/>
+      <stop offset="100%" stop-color="#1a4d2e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="400" cy="350" r="180" fill="#d4af37" opacity="0.15"/>
+  <circle cx="400" cy="350" r="110" fill="#d4af37" opacity="0.25"/>
+  <path d="M260 620c70-120 210-120 280 0" fill="none" stroke="#d4af37" stroke-width="8"/>
+  <path d="M300 700c50-80 150-80 200 0" fill="none" stroke="#d4af37" stroke-width="6"/>
+  <text x="50%" y="62%" text-anchor="middle" fill="#f0d98f" font-size="36" font-family="Playfair Display, serif">Jewellery</text>
+  <text x="50%" y="66%" text-anchor="middle" fill="#f5f5f5" font-size="18" font-family="Poppins, sans-serif" opacity="0.8">Placeholder Image</text>
+</svg>

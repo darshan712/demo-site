@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore our premium collections - Gold Jewellery, Diamond Jewellery, and Bridal Collections">
+    <meta name="keywords" content="gold jewellery, diamond jewellery, bridal collection, rings, bangles">
+    <title>Collections - Radiant Gold | Gold & Diamond Jewellery</title>
+    
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="fas fa-crown text-gold"></i> Radiant Gold
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="collections.html">Collections</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PAGE HEADER -->
+    <section class="page-header">
+        <h1>Our Collections</h1>
+        <p>Discover our premium range of gold and diamond jewellery</p>
+    </section>
+
+    <!-- FILTER SECTION -->
+    <section class="py-4">
+        <div class="container">
+            <div class="filter-buttons text-center">
+                <button class="btn btn-gold btn-sm me-2 mb-2 filter-btn active" data-filter="all">All Collections</button>
+                <button class="btn btn-outline-gold btn-sm me-2 mb-2 filter-btn" data-filter="gold">Gold Jewellery</button>
+                <button class="btn btn-outline-gold btn-sm me-2 mb-2 filter-btn" data-filter="diamond">Diamond Jewellery</button>
+                <button class="btn btn-outline-gold btn-sm mb-2 filter-btn" data-filter="bridal">Bridal Collection</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- COLLECTIONS GALLERY -->
+    <section class="collections-section py-5">
+        <div class="container">
+
+            <!-- GOLD JEWELLERY SECTION -->
+            <div class="collection-category mb-5" id="gold" data-category="gold">
+                <h2 class="section-title mb-4">Gold Jewellery</h2>
+                <p class="lead mb-4">Exquisite gold pieces for every occasion - Rings, Bangles, Necklaces, and Earrings</p>
+                
+                <div class="row g-4">
+                    <!-- Gold Item 1 -->
+                    <div class="col-md-6 col-lg-3 collection-item" data-category="gold">
+                        <div class="collection-image-wrapper">
+                            <img src="assets/placeholder-jewellery.svg" alt="Gold Ring" class="img-fluid collection-img">
+                            <div class="collection-info-overlay">
+                                <button class="btn btn-sm btn-gold view-details-btn" data-bs-toggle="modal" data-bs-target="#itemModal" data-item="Gold Ring - 22K">View Details</button>
+                            </div>
+                        </div>
+                        <h5 class="mt-3">Gold Ring - 22K</h5>
+                        <p class="text-muted small">Elegant Design with Gemstones</p>
+                    </div>
+
+                    <!-- Gold Item 2 -->
+                    <div class="col-md-6 col-lg-3 collection-item" data-category="gold">
+                        <div class="collection-image-wrapper">
+                            <img src="assets/placeholder-jewellery.svg" alt="Gold Necklace" class="img-fluid collection-img">
+                            <div class="collection-info-overlay">
+                                <button class="btn btn-sm btn-gold view-details-btn" data-bs-toggle="modal" data-bs-target="#itemModal" data-item="Gold Necklace Set">View Details</button>
+                            </div>
+                        </div>
+                        <h5 class="mt-3">Gold Necklace Set</h5>
+                        <p class="text-muted small">Premium Collection</p>
+                    </div>
+
+                    <!-- Gold Item 3 -->
+                    <div class="col-md-6 col-lg-3 collection-item" data-category="gold">
+                        <div class="collection-image-wrapper">
+                            <img src="assets/placeholder-jewellery.svg" alt="Gold Bangles" class="img-fluid collection-img">
+                            <div class="collection-info-overlay">
+                                <button class="btn btn-sm btn-gold view-details-btn" data-bs-toggle="modal" data-bs-target="#itemModal" data-item="Gold Bangles">View Details</button>
+                            </div>
+                        </div>
+                        <h5 class="mt-3">Gold Bangles</h5>
+                        <p class="text-muted small">Traditional & Modern Designs</p>
+                    </div>
+
+                    <!-- Gold Item 4 -->
+                    <div class="col-md-6 col-lg-3 collection-item" data-category="gold">
+                        <div class="collection-image-wrapper">
+                            <img src="assets/placeholder-jewellery.svg" alt="Gold Earrings" class="img-fluid collection-img">
+                            <div class="collection-info-overlay">
+                                <button class="btn btn-sm btn-gold view-details-btn" data-bs-toggle="modal" data-bs-target="#itemModal" data-item="Gold Earrings">View Details</button>
+                            </div>
+                        </div>
+                        <h5 class="mt-3">Gold Earrings</h5>
+                        <p class="text-muted small">Lightweight & Comfortable</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DIAMOND JEWELLERY SECTION -->
+            <div class="collection-category mb-5" id="diamond" data-category="diamond">
+                <h2 class="section-title mb-4">Diamond Jewellery</h2>
+                <p class="lead mb-4">IGI & GIA Certified Diamonds - Timeless elegance with complete authenticity</p>
+                
+                <div class="row g-4">
+                    <!-- Diamond Item 1 -->
+                    <div class="col-md-6 col-lg-3 collection-item" data-category="diamond">
+                        <div class="collection-image-wrapper">
+                            <img src="assets/placeholder-jewellery.svg" alt="Diamond Ring" class="img-fluid collection-img">
+                            <div class="collection-info-overlay">
+                                <button class="btn btn-sm btn-gold view-details-btn" data-bs-toggle="modal" data-bs-target="#itemModal" data-item="Solitaire Diamond Ring">View Details</button>
+                            </div>
+                        </div>
+                        <h5 class="mt-3">Solitaire Diamond Ring</h5>
+                        <p class="text-muted small">IGI Certified</p>
+                    </div>
+
+                    <!-- Diamond Item 2 -->
+                    <div class="col-md-6 col-lg-3 collection-item" data-category="diamond">
+                        <div class="collection-image-wrapper">
+                            <img src="assets/placeholder-jewellery.svg" alt="Diamond Pendant" class="img-fluid collection-img">
+                            <div class="collection-info-overlay">
+                                <button class="btn btn-sm btn-gold view-details-btn" data-bs-toggle="modal" data-bs-target="#itemModal" data-item="Diamond Pendant">View Details</button>
+                            </div>
+                        </div>
+                        <h5 class="mt-3">Diamond Pendant</h5>
+                        <p class="text-muted small">GIA Certified</p>
+                    </div>
+
+                    <!-- Diamond Item 3 -->
+                    <div class="col-md-6 col-lg-3 collection-item" data-category="diamond">
+                        <div class="collection-image-wrapper">
+                            <img src="assets/placeholder-jewellery.svg" alt="Diamond Earrings" class="img-fluid collection-img">
+                            <div class="collection-info-overlay">
+                                <button class="btn btn-sm btn-gold view-details-btn" data-bs-toggle="modal" data-bs-target="#itemModal" data-item="Diamond Stud Earrings">View Details</button>
+                            </div>
+                        </div>
+                        <h5 class="mt-3">Diamond Stud Earrings</h5>
+                        <p class="text-muted small">Matching Pair Set</p>
+                    </div>
+
+                    <!-- Diamond Item 4 -->
+                    <div class="col-md-6 col-lg-3 collection-item" data-category="diamond">
+                        <div class="collection-image-wrapper">
+                            <img src="assets/placeholder-jewellery.svg" alt="Diamond Bracelet" class="img-fluid collection-img">
+                            <div class="collection-info-overlay">
+                                <button class="btn btn-sm btn-gold view-details-btn" data-bs-toggle="modal" data-bs-target="#itemModal" data-item="Diamond Bracelet">View Details</button>
+                            </div>
+                        </div>
+                        <h5 class="mt-3">Diamond Bracelet</h5>
+                        <p class="text-muted small">Tennis Style</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BRIDAL COLLECTION SECTION -->
+            <div class="collection-category mb-5" id="bridal" data-category="bridal">
+                <h2 class="section-title mb-4">Bridal Collection</h2>
+                <p class="lead mb-4">Complete bridal sets designed for your special day - Make every moment magical</p>
+                
+                <div class="row g-4">
+                    <!-- Bridal Item 1 -->
+                    <div class="col-md-6 col-lg-3 collection-item" data-category="bridal">
+                        <div class="collection-image-wrapper">
+                            <img src="assets/placeholder-jewellery.svg" alt="Bridal Set 1" class="img-fluid collection-img">
+                            <div class="collection-info-overlay">
+                                <button class="btn btn-sm btn-gold view-details-btn" data-bs-toggle="modal" data-bs-target="#itemModal" data-item="Complete Bridal Set - Gold">View Details</button>
+                            </div>
+                        </div>
+                        <h5 class="mt-3">Complete Bridal Set - Gold</h5>
+                        <p class="text-muted small">Necklace, Bangles, Earrings</p>
+                    </div>
+
+                    <!-- Bridal Item 2 -->
+                    <div class="col-md-6 col-lg-3 collection-item" data-category="bridal">
+                        <div class="collection-image-wrapper">
+                            <img src="assets/placeholder-jewellery.svg" alt="Bridal Set 2" class="img-fluid collection-img">
+                            <div class="collection-info-overlay">
+                                <button class="btn btn-sm btn-gold view-details-btn" data-bs-toggle="modal" data-bs-target="#itemModal" data-item="Diamond & Gold Bridal Set">View Details</button>
+                            </div>
+                        </div>
+                        <h5 class="mt-3">Diamond & Gold Bridal Set</h5>
+                        <p class="text-muted small">Premium Collection</p>
+                    </div>
+
+                    <!-- Bridal Item 3 -->
+                    <div class="col-md-6 col-lg-3 collection-item" data-category="bridal">
+                        <div class="collection-image-wrapper">
+                            <img src="assets/placeholder-jewellery.svg" alt="Bridal Necklace" class="img-fluid collection-img">
+                            <div class="collection-info-overlay">
+                                <button class="btn btn-sm btn-gold view-details-btn" data-bs-toggle="modal" data-bs-target="#itemModal" data-item="Bridal Necklace">View Details</button>
+                            </div>
+                        </div>
+                        <h5 class="mt-3">Bridal Necklace</h5>
+                        <p class="text-muted small">Kundan & Pearl Work</p>
+                    </div>
+
+                    <!-- Bridal Item 4 -->
+                    <div class="col-md-6 col-lg-3 collection-item" data-category="bridal">
+                        <div class="collection-image-wrapper">
+                            <img src="assets/placeholder-jewellery.svg" alt="Bridal Maang Tika" class="img-fluid collection-img">
+                            <div class="collection-info-overlay">
+                                <button class="btn btn-sm btn-gold view-details-btn" data-bs-toggle="modal" data-bs-target="#itemModal" data-item="Bridal Maang Tika">View Details</button>
+                            </div>
+                        </div>
+                        <h5 class="mt-3">Bridal Maang Tika</h5>
+                        <p class="text-muted small">Elegant & Traditional</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ITEM DETAILS MODAL -->
+    <div class="modal fade" id="itemModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content bg-dark text-white">
+                <div class="modal-header border-gold">
+                    <h5 class="modal-title text-gold" id="modalItemName">Item Name</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <img src="assets/placeholder-jewellery.svg" alt="Product" class="img-fluid mb-3">
+                        </div>
+                        <div class="col-md-6">
+                            <h6 class="text-gold mb-3">Product Details</h6>
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><i class="fas fa-check text-gold"></i> <strong>Material:</strong> 22K Gold / Certified Diamond</li>
+                                <li class="mb-2"><i class="fas fa-check text-gold"></i> <strong>Purity:</strong> BIS Hallmarked</li>
+                                <li class="mb-2"><i class="fas fa-check text-gold"></i> <strong>Certification:</strong> IGI / GIA Certified (if applicable)</li>
+                                <li class="mb-2"><i class="fas fa-check text-gold"></i> <strong>Design:</strong> Available in multiple sizes</li>
+                                <li class="mb-2"><i class="fas fa-check text-gold"></i> <strong>Customization:</strong> Available on request</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr class="bg-gold">
+                    <p class="text-muted">For detailed pricing, specifications, and availability, please contact us directly.</p>
+                </div>
+                <div class="modal-footer border-gold">
+                    <a href="https://wa.me/919876543210?text=Hello%20Radiant%20Gold,%20I%20am%20interested%20in%20this%20item" class="btn btn-gold">
+                        <i class="fab fa-whatsapp"></i> Enquire Now
+                    </a>
+                    <button type="button" class="btn btn-outline-gold" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA SECTION -->
+    <section class="cta-section py-5">
+        <div class="container text-center">
+            <h2 class="display-5 fw-bold mb-4">Can't Find What You're Looking For?</h2>
+            <p class="lead mb-4">We offer custom jewellery design - bring your ideas to life</p>
+            <a href="https://wa.me/919876543210?text=Hello%20Radiant%20Gold,%20I%20would%20like%20to%20discuss%20custom%20jewellery" class="btn btn-gold btn-lg">
+                <i class="fab fa-whatsapp"></i> Custom Design Enquiry
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer-section py-5">
+        <div class="container">
+            <div class="row g-4 mb-4">
+                <div class="col-md-3">
+                    <h6 class="text-gold mb-3">
+                        <i class="fas fa-crown"></i> Radiant Gold
+                    </h6>
+                    <p class="small">Premium Gold & Diamond Jewellery Since 1998.</p>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="text-gold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="index.html" class="text-decoration-none text-white-50">Home</a></li>
+                        <li><a href="collections.html" class="text-decoration-none text-white-50">Collections</a></li>
+                        <li><a href="about.html" class="text-decoration-none text-white-50">About Us</a></li>
+                        <li><a href="contact.html" class="text-decoration-none text-white-50">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="text-gold mb-3">Contact</h6>
+                    <p class="small mb-2"><i class="fas fa-phone"></i> +91 98765 43210</p>
+                    <p class="small"><i class="fas fa-envelope"></i> info@radiantgold.com</p>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="text-gold mb-3">Follow Us</h6>
+                    <a href="#" class="text-gold me-3"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="text-gold me-3"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-gold"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <hr class="bg-gold">
+            <p class="text-center small text-white-50">&copy; 2024 Radiant Gold. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- STICKY WHATSAPP BUTTON -->
+    <a href="https://wa.me/919876543210?text=Hello%20Radiant%20Gold,%20I%20would%20like%20to%20know%20more" class="sticky-whatsapp-btn" title="Chat with us on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- STICKY CALL BUTTON (Mobile Only) -->
+    <a href="tel:+919876543210" class="sticky-call-btn" title="Call us">
+        <i class="fas fa-phone"></i>
+    </a>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
