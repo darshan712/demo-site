@@ -9,11 +9,13 @@
     --primary-darker: #0f0f0f;
     --gold: #d4af37;
     --gold-light: #f0d98f;
-    --dark-green: #1a4d2e;
+    --dark-green: #6b1f3d;
     --accent: #c9b037;
     --text-light: #f5f5f5;
     --text-muted: #a0a0a0;
     --border-color: #333333;
+    --burgundy: #7d1935;
+    --burgundy-dark: #5a1428;
 }
 
 /* GENERAL STYLES */
@@ -112,7 +114,7 @@ a {
     justify-content: center;
     text-align: center;
     overflow: hidden;
-    background: linear-gradient(135deg, var(--primary-darker) 0%, var(--dark-green) 100%);
+    background: linear-gradient(135deg, var(--primary-darker) 0%, var(--burgundy-dark) 100%);
 }
 
 .hero-overlay {
@@ -209,7 +211,7 @@ a {
 
 .highlight-card {
     padding: 2rem;
-    background: linear-gradient(135deg, rgba(212, 175, 55, 0.05) 0%, rgba(26, 77, 46, 0.1) 100%);
+    background: linear-gradient(135deg, rgba(212, 175, 55, 0.05) 0%, rgba(107, 31, 61, 0.1) 100%);
     border: 1px solid var(--border-color);
     border-radius: 1rem;
     transition: all 0.3s ease;
@@ -370,7 +372,7 @@ a {
 }
 
 .testimonial-card {
-    background: linear-gradient(135deg, rgba(212, 175, 55, 0.05) 0%, rgba(26, 77, 46, 0.1) 100%);
+    background: linear-gradient(135deg, rgba(212, 175, 55, 0.05) 0%, rgba(107, 31, 61, 0.1) 100%);
     border: 1px solid var(--border-color);
     padding: 2rem;
     border-radius: 1rem;
@@ -389,7 +391,7 @@ a {
 
 /* CTA SECTION */
 .cta-section {
-    background: linear-gradient(135deg, var(--dark-green) 0%, var(--primary-darker) 100%);
+    background: linear-gradient(135deg, var(--burgundy) 0%, var(--primary-darker) 100%);
     border-top: 3px solid var(--gold);
     border-bottom: 3px solid var(--gold);
     padding: 4rem 0 !important;
@@ -435,7 +437,7 @@ a {
 
 /* PAGE HEADER */
 .page-header {
-    background: linear-gradient(135deg, var(--primary-darker) 0%, var(--dark-green) 100%);
+    background: linear-gradient(135deg, var(--primary-darker) 0%, var(--burgundy-dark) 100%);
     padding: 6rem 2rem;
     text-align: center;
     border-bottom: 3px solid var(--gold);
@@ -538,7 +540,7 @@ a {
 /* ABOUT PAGE */
 .experience-card {
     padding: 2rem;
-    background: linear-gradient(135deg, rgba(212, 175, 55, 0.05) 0%, rgba(26, 77, 46, 0.1) 100%);
+    background: linear-gradient(135deg, rgba(212, 175, 55, 0.05) 0%, rgba(107, 31, 61, 0.1) 100%);
     border: 1px solid var(--border-color);
     border-radius: 1rem;
     transition: all 0.3s ease;
@@ -557,7 +559,7 @@ a {
 }
 
 .certification-card {
-    background: linear-gradient(135deg, rgba(212, 175, 55, 0.05) 0%, rgba(26, 77, 46, 0.1) 100%);
+    background: linear-gradient(135deg, rgba(212, 175, 55, 0.05) 0%, rgba(107, 31, 61, 0.1) 100%);
     border: 1px solid var(--border-color);
     border-radius: 1rem;
     padding: 2rem;
@@ -578,20 +580,20 @@ a {
 
 .value-item {
     padding: 1.5rem;
-    background: linear-gradient(135deg, rgba(212, 175, 55, 0.05) 0%, rgba(26, 77, 46, 0.1) 100%);
+    background: linear-gradient(135deg, rgba(212, 175, 55, 0.05) 0%, rgba(107, 31, 61, 0.1) 100%);
     border-left: 4px solid var(--gold);
     border-radius: 0.8rem;
     transition: all 0.3s ease;
 }
 
 .value-item:hover {
-    background: linear-gradient(135deg, rgba(212, 175, 55, 0.1) 0%, rgba(26, 77, 46, 0.15) 100%);
+    background: linear-gradient(135deg, rgba(212, 175, 55, 0.1) 0%, rgba(107, 31, 61, 0.15) 100%);
     transform: translateX(5px);
 }
 
 /* CONTACT PAGE */
 .contact-info-card {
-    background: linear-gradient(135deg, rgba(212, 175, 55, 0.05) 0%, rgba(26, 77, 46, 0.1) 100%);
+    background: linear-gradient(135deg, rgba(212, 175, 55, 0.05) 0%, rgba(107, 31, 61, 0.1) 100%);
     border: 1px solid var(--border-color);
     padding: 2rem;
     border-radius: 1rem;
@@ -647,7 +649,7 @@ a {
 }
 
 .contact-method {
-    background: linear-gradient(135deg, rgba(212, 175, 55, 0.05) 0%, rgba(26, 77, 46, 0.1) 100%);
+    background: linear-gradient(135deg, rgba(212, 175, 55, 0.05) 0%, rgba(107, 31, 61, 0.1) 100%);
     padding: 2rem;
     border-radius: 1rem;
     border: 1px solid var(--border-color);
