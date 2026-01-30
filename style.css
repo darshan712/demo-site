@@ -58,11 +58,58 @@ a {
     background-color: var(--gold) !important;
 }
 
+/* TOP BAR */
+.topbar {
+    background: linear-gradient(90deg, var(--burgundy-dark), var(--primary-darker));
+    border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+    color: var(--text-light);
+    font-size: 0.85rem;
+}
+
+.topbar-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.5rem 0;
+    gap: 1rem;
+}
+
+.topbar-left,
+.topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.topbar a {
+    color: var(--text-light);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.topbar a:hover {
+    color: var(--gold);
+}
+
+.topbar i {
+    color: var(--gold);
+    margin-right: 0.35rem;
+}
+
 /* NAVBAR STYLES */
 .navbar {
-    background-color: rgba(26, 26, 26, 0.98) !important;
-    border-bottom: 2px solid var(--gold);
+    background-color: rgba(15, 15, 15, 0.85) !important;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.35);
     padding: 1rem 0;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.navbar.navbar-scrolled {
+    background-color: rgba(10, 10, 10, 0.95) !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    padding: 0.7rem 0;
 }
 
 .navbar-brand {
@@ -81,6 +128,7 @@ a {
     margin: 0 1rem;
     position: relative;
     transition: color 0.3s ease;
+    letter-spacing: 0.4px;
 }
 
 .nav-link::after {
@@ -754,6 +802,17 @@ a {
 
 /* MOBILE RESPONSIVE */
 @media (max-width: 768px) {
+    .topbar-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+
+    .topbar-left,
+    .topbar-right {
+        gap: 0.75rem;
+    }
+
     .hero-title {
         font-size: 2.5rem;
     }

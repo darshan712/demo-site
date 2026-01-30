@@ -264,6 +264,21 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 
 // ==========================================
+// NAVBAR SCROLL EFFECT
+// ==========================================
+
+window.addEventListener('scroll', function() {
+    const navbar = document.querySelector('.navbar');
+    if (!navbar) return;
+
+    if (window.scrollY > 20) {
+        navbar.classList.add('navbar-scrolled');
+    } else {
+        navbar.classList.remove('navbar-scrolled');
+    }
+});
+
+// ==========================================
 // FORM VALIDATION
 // ==========================================
 
