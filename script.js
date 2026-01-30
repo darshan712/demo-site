@@ -97,7 +97,7 @@ function initializeFormHandlers() {
             // If WhatsApp is checked, open WhatsApp
             if (whatsappCheckbox) {
                 const whatsappMessage = `Hello Radiant Gold,\n\nName: ${name}\nPhone: ${phone}\nSubject: ${subject}\n\nMessage: ${message}`;
-                const whatsappUrl = `https://wa.me/919876543210?text=${encodeURIComponent(whatsappMessage)}`;
+                const whatsappUrl = `https://wa.me/918657673226?text=${encodeURIComponent(whatsappMessage)}`;
                 window.open(whatsappUrl, '_blank');
             }
 
